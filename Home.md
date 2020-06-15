@@ -1,1 +1,1 @@
-_
+[![`xterm-js-sys` `with-input` demo](https://raw.githubusercontent.com/wiki/rrbutani/xterm-js-sys/assets/xterm-js-sys-demo-loop.gif)](https://rrbutani.github.io/xterm-js-sys/examples/with-input/index.html)
